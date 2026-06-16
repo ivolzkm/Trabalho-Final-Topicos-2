@@ -1,4 +1,3 @@
-````markdown
 # PedidoInternoImpressao
 
 Aplicação desktop em Java para criação de pedidos internos relacionados à solução de problemas específicos ao contrato de terceirização de impressão.
