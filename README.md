@@ -54,7 +54,7 @@ src/
 
 O sistema utiliza tabelas para armazenar usuários e pedidos internos.
 
-Estrutura sugerida:
+Estrutura:
 
 ```sql
 CREATE DATABASE pedido_interno_impressao;
